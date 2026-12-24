@@ -1,0 +1,21 @@
+{
+  "name": "unwhelm-proposal-manager",
+  "version": "0.1.0",
+  "description": "Build, review, validate, export, and accept Unwhelm proposals through the hosted MCP server.",
+  "author": {
+    "name": "Unwhelm"
+  },
+  "homepage": "https://unwhelm.net",
+  "repository": "https://github.com/edmund-landgraf/unwhelm-proposal-manager-plugin",
+  "license": "MIT",
+  "keywords": [
+    "unwhelm",
+    "proposal-management",
+    "rfp",
+    "mcp",
+    "sales-engineering"
+  ],
+  "logo": "logo.svg",
+  "skills": "skills/",
+  "mcpServers": "mcp.json"
+}

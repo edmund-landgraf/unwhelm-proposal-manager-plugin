@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Unwhelm Proposal Manager</title>
+  <desc id="desc">A blue-green proposal document mark on a dark plate.</desc>
+  <rect width="512" height="512" rx="112" fill="#102a43"/>
+  <path d="M140 96h176l56 56v264H140z" fill="#f4fbfa"/>
+  <path d="M316 96v72h72" fill="#b7e4dc"/>
+  <path d="M180 214h152M180 266h152M180 318h104" stroke="#167d78" stroke-width="24" stroke-linecap="round"/>
+  <path d="m184 372 30 30 70-76" fill="none" stroke="#f4a261" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
